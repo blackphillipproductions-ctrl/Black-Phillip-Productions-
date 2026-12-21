@@ -1,0 +1,1 @@
+import{NextResponse}from'next/server';export async function POST(req:Request){const{projectId,choice}=await req.json();if(!projectId||!['yes','no'].includes(choice))return NextResponse.json({error:'Invalid vote'},{status:400});return NextResponse.json({error:'Voting is disabled until authenticated membership and database checks are implemented.'},{status:501})}
